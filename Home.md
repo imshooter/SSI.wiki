@@ -16,6 +16,7 @@ SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries 
 * [Installation](Installation) lists what each library needs and the order of the includes.
 * [Conventions](Conventions) explains the names, tags, events and macros every library shares.
 * [Troubleshooting](Troubleshooting) covers the errors seen most often and how to solve them.
+* [Performance](Performance) compares SSI with YSI and PawnPlus, with and without a JIT.
 
 ## Libraries
 

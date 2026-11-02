@@ -5,6 +5,7 @@
 * [Installation](Installation)
 * [Conventions](Conventions)
 * [Troubleshooting](Troubleshooting)
+* [Performance](Performance)
 
 **SSI**
 
