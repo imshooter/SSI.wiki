@@ -21,6 +21,8 @@
 * [iterator](SSI-iterator)
 * [queue](SSI-queue)
 * [schedule](SSI-schedule)
+* [string](SSI-string)
+* [task](SSI-task)
 * [test](SSI-test)
 * [unique](SSI-unique)
 * [va](SSI-va)
