@@ -50,6 +50,8 @@ new const
 `streamer` and `SSI_Extra\inline-timers` include `SSI\hooks` themselves, so
 they come first.
 
+[![Forklift Operator, a video of the library in game](https://img.youtube.com/vi/vmpc3S9qn3M/maxresdefault.jpg)](https://youtu.be/vmpc3S9qn3M)
+
 ## API
 
 ### `CreateCrate`
