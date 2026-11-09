@@ -16,6 +16,8 @@ blip. The marks are hidden while the player is in it, as driver or
 passenger, and come back when they get out. A player is sent to one vehicle
 at a time.
 
+![The yellow arrow over a trailer the player was sent to](images/vehicle-objective.png)
+
 ## API
 
 ### `SetPlayerObjectiveVehicle`
