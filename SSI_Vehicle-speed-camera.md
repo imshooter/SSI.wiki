@@ -40,6 +40,8 @@ hook OnPlayerTriggeredSpeedCamera(playerid, SpeedCamera:cameraid, Float:speed, F
 - With `SPEED_CAMERA_FLASH` defined before the include, the screen of a
   driver caught flashes white for `SPEED_CAMERA_FLASH_TIME` milliseconds.
 
+![The flash of a speed camera on a speeding bike](images/speed-camera-flash.png) ![The fine shown after the flash, with the camera overhead](images/speed-camera-fine.png)
+
 ## API
 
 ### `CreateSpeedCamera`
