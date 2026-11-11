@@ -39,8 +39,10 @@
 
 **SSI_Vehicle**
 
+* [colour](SSI_Vehicle-colour)
 * [components](SSI_Vehicle-components)
 * [forklift](SSI_Vehicle-forklift)
+* [freight](SSI_Vehicle-freight)
 * [math](SSI_Vehicle-math)
 * [model](SSI_Vehicle-model)
 * [neon](SSI_Vehicle-neon)
