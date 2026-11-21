@@ -26,6 +26,7 @@
 * [test](SSI-test)
 * [unique](SSI-unique)
 * [va](SSI-va)
+* [version](SSI-version)
 
 **SSI_Extra**
 
@@ -36,6 +37,11 @@
 * [inline-object](SSI_Extra-inline-object)
 * [inline-pg](SSI_Extra-inline-pg)
 * [inline-timers](SSI_Extra-inline-timers)
+
+**SSI_Player**
+
+* [animation-preload](SSI_Player-animation-preload)
+* [fps](SSI_Player-fps)
 
 **SSI_Vehicle**
 
@@ -49,3 +55,8 @@
 * [objective](SSI_Vehicle-objective)
 * [parts](SSI_Vehicle-parts)
 * [speed-camera](SSI_Vehicle-speed-camera)
+
+**SSI_World**
+
+* [map-file](SSI_World-map-file)
+* [zone](SSI_World-zone)
