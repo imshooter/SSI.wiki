@@ -1,7 +1,7 @@
 # SSI\unique
 
 ```pawn
-#include <SSI/unique>
+#include <SSI\unique>
 ```
 
 ## Requirements
@@ -10,13 +10,13 @@
 
 ## Quick Start
 
-Unique names: every `#include <SSI/unique>` moves on to a new suffix
+Unique names: every `#include <SSI\unique>` moves on to a new suffix
 of two characters, and `SSI_UNIQUE<prefix...suffix>` writes the current one
 where the `...` is. The same declaration in two files, each including this
 first, becomes two names:
 
 ```pawn
-#include <SSI/unique>
+#include <SSI\unique>
 
 forward SSI_UNIQUE<@Reload_...>();
 public SSI_UNIQUE<@Reload_...>() {

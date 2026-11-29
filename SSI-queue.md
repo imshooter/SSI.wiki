@@ -1,7 +1,7 @@
 # SSI\queue
 
 ```pawn
-#include <SSI/queue>
+#include <SSI\queue>
 ```
 
 ## Requirements
@@ -15,7 +15,7 @@ The array is declared with the queue and read and written as any array, a row
 at a time, with the fields of an enum when it has two dimensions:
 
 ```pawn
-#include <SSI/queue>
+#include <SSI\queue>
 
 enum E_TAXI_CALL {
     E_TAXI_CALL_PLAYER,

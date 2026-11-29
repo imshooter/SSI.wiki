@@ -6,9 +6,9 @@
 SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries live in the `SSI` folder, the inline versions of plugin functions in `SSI_Extra`, the player libraries in `SSI_Player`, the vehicle libraries in `SSI_Vehicle`, and the libraries of the map in `SSI_World`. Each one is included by its folder and name:
 
 ```pawn
-#include <SSI/collection>
-#include <SSI/command>
-#include <SSI/hooks>
+#include <SSI\collection>
+#include <SSI\command>
+#include <SSI\hooks>
 ```
 
 ## Guides
@@ -39,7 +39,7 @@ SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries 
 | [string](SSI-string) | Strings changed in place and compared, beyond the natives of open.mp. |
 | [task](SSI-task) | Functions that run on their own every so many milliseconds, as the tasks of y_timers. |
 | [test](SSI-test) | Tests, as in y_testing: functions declared with `test` that the script runs one after another when it starts, with checks that print what failed and where. |
-| [unique](SSI-unique) | Unique names: every `#include <SSI/unique>` moves on to a new suffix of two characters, and `SSI_UNIQUE<prefix...suffix>` writes the current one where the `...` is. |
+| [unique](SSI-unique) | Unique names: every `#include <SSI\unique>` moves on to a new suffix of two characters, and `SSI_UNIQUE<prefix...suffix>` writes the current one where the `...` is. |
 | [va](SSI-va) | Variable arguments: `___(n)` passes on the arguments a function got, from its `n`th on, anywhere among the arguments of a call, as y_va's `___`. |
 | [version](SSI-version) | The version shared by the SSI libraries and their startup banner. |
 

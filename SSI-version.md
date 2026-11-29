@@ -1,7 +1,7 @@
 # SSI\version
 
 ```pawn
-#include <SSI/version>
+#include <SSI\version>
 ```
 
 ## Quick Start

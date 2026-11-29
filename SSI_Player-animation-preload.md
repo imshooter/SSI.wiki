@@ -1,7 +1,7 @@
 # SSI_Player\animation-preload
 
 ```pawn
-#include <SSI_Player/animation-preload>
+#include <SSI_Player\animation-preload>
 ```
 
 ## Requirements

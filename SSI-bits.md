@@ -1,7 +1,7 @@
 # SSI\bits
 
 ```pawn
-#include <SSI/bits>
+#include <SSI\bits>
 ```
 
 ## Requirements

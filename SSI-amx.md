@@ -1,7 +1,7 @@
 # SSI\amx
 
 ```pawn
-#include <SSI/amx>
+#include <SSI\amx>
 ```
 
 ## Requirements

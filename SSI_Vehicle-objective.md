@@ -1,7 +1,7 @@
 # SSI_Vehicle\objective
 
 ```pawn
-#include <SSI_Vehicle/objective>
+#include <SSI_Vehicle\objective>
 ```
 
 ## Requirements

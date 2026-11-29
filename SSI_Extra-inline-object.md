@@ -1,7 +1,7 @@
 # SSI_Extra\inline-object
 
 ```pawn
-#include <SSI_Extra/inline-object>
+#include <SSI_Extra\inline-object>
 ```
 
 ## Requirements
@@ -17,7 +17,7 @@ Dynamic objects that call an inline when they finish moving, while a player
 edits them, or when a player selects one:
 
 ```pawn
-#include <SSI_Extra/inline-object>
+#include <SSI_Extra\inline-object>
 
 OpenGate(playerid, STREAMER_TAG_OBJECT:gate) {
     inline OnOpened() {

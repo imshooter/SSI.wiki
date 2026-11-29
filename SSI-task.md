@@ -1,7 +1,7 @@
 # SSI\task
 
 ```pawn
-#include <SSI/task>
+#include <SSI\task>
 ```
 
 ## Requirements
@@ -15,8 +15,8 @@ y_timers. A `task` runs from `OnGameModeInit` while the script lives. A
 `ptask` runs for each player from the moment they connect until they leave.
 
 ```pawn
-#include <SSI/task>
-#include <SSI/hooks>
+#include <SSI\task>
+#include <SSI\hooks>
 
 task SaveWorld[60000]() {
     SaveHouses();

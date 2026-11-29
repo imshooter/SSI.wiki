@@ -1,7 +1,7 @@
 # SSI\inline
 
 ```pawn
-#include <SSI/inline>
+#include <SSI\inline>
 ```
 
 ## Requirements
@@ -18,7 +18,7 @@ is written, and can be called after the outer function returned, as by a
 timer:
 
 ```pawn
-#include <SSI/inline>
+#include <SSI\inline>
 
 Remind(playerid) {
     new

@@ -30,10 +30,10 @@ Each library is included by its folder and name, and includes the libraries it n
 
 ```pawn
 #include <open.mp>
-#include <SSI/collection>
-#include <SSI/iterator>
-#include <SSI/command>
-#include <SSI/hooks>
+#include <SSI\collection>
+#include <SSI\iterator>
+#include <SSI\command>
+#include <SSI\hooks>
 ```
 
 `SSI\hooks` gives every file that includes it new names for its hooks, so a file that declares hooks includes it after every other include. The libraries that declare hooks of their own include it for themselves.

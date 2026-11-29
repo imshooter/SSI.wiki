@@ -1,7 +1,7 @@
 # SSI_Extra\inline-pg
 
 ```pawn
-#include <SSI_Extra/inline-pg>
+#include <SSI_Extra\inline-pg>
 ```
 
 ## Requirements
@@ -17,7 +17,7 @@ Queries of the omp-postgresql component answered by an inline, with every
 value sent apart from the query, so nothing is ever escaped:
 
 ```pawn
-#include <SSI_Extra/inline-pg>
+#include <SSI_Extra\inline-pg>
 
 new
     gDatabase

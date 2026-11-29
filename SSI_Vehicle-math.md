@@ -1,7 +1,7 @@
 # SSI_Vehicle\math
 
 ```pawn
-#include <SSI_Vehicle/math>
+#include <SSI_Vehicle\math>
 ```
 
 ## Requirements

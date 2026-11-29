@@ -1,7 +1,7 @@
 # SSI_Vehicle\freight
 
 ```pawn
-#include <SSI_Vehicle/freight>
+#include <SSI_Vehicle\freight>
 ```
 
 ## Requirements

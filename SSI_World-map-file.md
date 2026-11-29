@@ -1,7 +1,7 @@
 # SSI_World\map-file
 
 ```pawn
-#include <SSI_World/map-file>
+#include <SSI_World\map-file>
 ```
 
 ## Requirements

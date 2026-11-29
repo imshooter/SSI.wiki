@@ -1,7 +1,7 @@
 # SSI_Vehicle\model
 
 ```pawn
-#include <SSI_Vehicle/model>
+#include <SSI_Vehicle\model>
 ```
 
 ## Requirements
