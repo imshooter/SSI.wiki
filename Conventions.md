@@ -12,7 +12,7 @@ Every SSI library follows the same rules, so a library that is new to you reads 
 ## Names
 
 * Functions are named after their structure and what they do: `Collection_Alloc`, `Dictionary_Set`, `Bits_Let`, `Command_GetByName`, `Group_AddPlayer`.
-* A function that answers through an inline ends in `Inline`, after the function it wraps: `MySQL_ThreadedQueryInline`, `Dialog_ShowInline`.
+* A function that answers through an inline ends in `Inline`, after the function it wraps: `MySQL_TQueryInline`, `Dialog_ShowInline`.
 * The verbs keep one meaning everywhere. `Set` writes a value, `Clear` empties the whole structure, `Count` gives how many there are and `IsValid` tells whether an id exists.
 * Names that start with `SSI@` are internal. The macros call them from your code, so they are global, but they are not part of the interface and may change.
 * Variables that a declaration makes for you end in `@SSI_` and a field, as `Name@SSI_next`.

@@ -50,7 +50,7 @@ SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries 
 | [inline-argon2](SSI_Extra-inline-argon2) | Hashing and checking passwords with Argon2id through the async_crypto plugin, answered by an inline. |
 | [inline-bcrypt](SSI_Extra-inline-bcrypt) | Hashing and checking passwords with bcrypt, answered by an inline. |
 | [inline-dialog](SSI_Extra-inline-dialog) | Dialogs answered by an inline. |
-| [inline-mysql](SSI_Extra-inline-mysql) | Queries of the mysql component answered by an inline. |
+| [inline-mysql](SSI_Extra-inline-mysql) | Queries of the mysql plugin answered by an inline. |
 | [inline-object](SSI_Extra-inline-object) | Dynamic objects that call an inline when they finish moving, while a player edits them, or when a player selects one. |
 | [inline-pg](SSI_Extra-inline-pg) | Queries of the omp-postgresql component answered by an inline, with every value sent apart from the query, so nothing is ever escaped. |
 | [inline-timers](SSI_Extra-inline-timers) | Timers that call an inline. |

@@ -107,7 +107,7 @@ thing goes, so an answer that comes later, as from the database, never runs,
 even when something else took its id by then:
 
 ```pawn
-MySQL_ThreadedQueryInline(gDatabase, EBC(playerid, using inline OnFound), "SELECT ...");
+MySQL_TQueryInline(gDatabase, EBC(playerid, using inline OnFound), "SELECT ...");
 ```
 
 The tag of the owner tells what it is. Without one it is a player, freed when
@@ -127,7 +127,7 @@ forward InlineSite:EBC(owner, InlineSite:callback);
 Give an inline to an owner, as y_ebc does: it is freed, and never called again, when the owner goes.
 
 ```pawn
-MySQL_ThreadedQueryInline(gDatabase, EBC(playerid, using inline OnFound), "SELECT ...");
+MySQL_TQueryInline(gDatabase, EBC(playerid, using inline OnFound), "SELECT ...");
 Timer_StartInline(EBC(Vehicle:vehicleid, using inline OnTick), 1000);
 ```
 
