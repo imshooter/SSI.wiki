@@ -1,7 +1,7 @@
 # SSI\dictionary
 
 ```pawn
-#include <SSI\dictionary>
+#include <SSI/dictionary>
 ```
 
 ## Requirements
@@ -16,7 +16,7 @@ brackets of the declaration pick the kind of key, and every call names a
 dictionary of text keys with `<>`:
 
 ```pawn
-#include <SSI\dictionary>
+#include <SSI/dictionary>
 
 static
     Dictionary:Expiry<MAX_EXPIRY_BUCKETS>,

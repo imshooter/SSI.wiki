@@ -1,7 +1,7 @@
 # SSI_Extra\inline-mysql
 
 ```pawn
-#include <SSI_Extra\inline-mysql>
+#include <SSI_Extra/inline-mysql>
 ```
 
 ## Requirements
@@ -15,7 +15,7 @@
 Queries of the mysql component answered by an inline:
 
 ```pawn
-#include <SSI_Extra\inline-mysql>
+#include <SSI_Extra/inline-mysql>
 
 ShowAge(playerid, const name[]) {
     inline OnFound(error) {

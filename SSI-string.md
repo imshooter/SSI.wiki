@@ -1,7 +1,7 @@
 # SSI\string
 
 ```pawn
-#include <SSI\string>
+#include <SSI/string>
 ```
 
 ## Requirements

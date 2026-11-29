@@ -1,7 +1,7 @@
 # SSI_Extra\inline-timers
 
 ```pawn
-#include <SSI_Extra\inline-timers>
+#include <SSI_Extra/inline-timers>
 ```
 
 ## Requirements
@@ -14,7 +14,7 @@
 Timers that call an inline:
 
 ```pawn
-#include <SSI_Extra\inline-timers>
+#include <SSI_Extra/inline-timers>
 
 Remind(playerid) {
     new

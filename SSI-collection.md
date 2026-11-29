@@ -1,7 +1,7 @@
 # SSI\collection
 
 ```pawn
-#include <SSI\collection>
+#include <SSI/collection>
 ```
 
 ## Requirements

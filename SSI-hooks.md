@@ -1,7 +1,7 @@
 # SSI\hooks
 
 ```pawn
-#include <SSI\hooks>
+#include <SSI/hooks>
 ```
 
 ## Requirements
@@ -18,7 +18,7 @@ hooks the same callback once, or more often with a suffix written after the
 name of the callback: `hook OnPlayerConnect@1(playerid)`.
 
 ```pawn
-#include <SSI\hooks>
+#include <SSI/hooks>
 
 hook OnPlayerConnect(playerid) {
     SendClientMessage(playerid, -1, "Welcome.");

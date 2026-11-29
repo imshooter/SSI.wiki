@@ -1,7 +1,7 @@
 # SSI_Vehicle\colour
 
 ```pawn
-#include <SSI_Vehicle\colour>
+#include <SSI_Vehicle/colour>
 ```
 
 ## Quick Start

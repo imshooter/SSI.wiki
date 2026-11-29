@@ -1,7 +1,7 @@
 # SSI\test
 
 ```pawn
-#include <SSI\test>
+#include <SSI/test>
 ```
 
 ## Requirements
@@ -18,7 +18,7 @@ its tests next to its code at no cost.
 
 ```pawn
 #define SSI_TESTS
-#include <SSI\test>
+#include <SSI/test>
 
 test BusinessPrice() {
     new const

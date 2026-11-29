@@ -1,7 +1,7 @@
 # SSI_Vehicle\speed-camera
 
 ```pawn
-#include <SSI_Vehicle\speed-camera>
+#include <SSI_Vehicle/speed-camera>
 ```
 
 ## Requirements

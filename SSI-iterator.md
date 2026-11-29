@@ -1,7 +1,7 @@
 # SSI\iterator
 
 ```pawn
-#include <SSI\iterator>
+#include <SSI/iterator>
 ```
 
 ## Requirements
@@ -15,7 +15,7 @@ The ids the server hands out, in collections this script walks with
 `foreach`, as y_foreach keeps its iterators:
 
 ```pawn
-#include <SSI\iterator>
+#include <SSI/iterator>
 
 foreach (new playerid : Player) {
 }

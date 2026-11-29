@@ -1,7 +1,7 @@
 # SSI\va
 
 ```pawn
-#include <SSI\va>
+#include <SSI/va>
 ```
 
 ## Requirements

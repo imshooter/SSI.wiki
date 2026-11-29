@@ -1,7 +1,7 @@
 # SSI\command
 
 ```pawn
-#include <SSI\command>
+#include <SSI/command>
 ```
 
 ## Requirements
@@ -17,7 +17,7 @@ Commands, as Pawn.CMD and y_commands keep them: a function for each command,
 found by its name when a player types it.
 
 ```pawn
-#include <SSI\command>
+#include <SSI/command>
 
 CMD:heal(playerid, params[]) {
     SetPlayerHealth(playerid, 100.0);

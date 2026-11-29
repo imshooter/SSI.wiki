@@ -1,7 +1,7 @@
 # SSI_Player\fps
 
 ```pawn
-#include <SSI_Player\fps>
+#include <SSI_Player/fps>
 ```
 
 ## Requirements

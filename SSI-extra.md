@@ -1,7 +1,7 @@
 # SSI\extra
 
 ```pawn
-#include <SSI\extra>
+#include <SSI/extra>
 ```
 
 ## Requirements
@@ -17,7 +17,7 @@ number is an array index. Columns are made by name in a hook of
 `OnExtraInit`, and every id starts with the default of each column:
 
 ```pawn
-#include <SSI\extra>
+#include <SSI/extra>
 
 new
     Extra:VehicleExtra<MAX_VEHICLES, 8>

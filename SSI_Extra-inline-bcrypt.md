@@ -1,7 +1,7 @@
 # SSI_Extra\inline-bcrypt
 
 ```pawn
-#include <SSI_Extra\inline-bcrypt>
+#include <SSI_Extra/inline-bcrypt>
 ```
 
 ## Requirements
@@ -14,7 +14,7 @@
 Hashing and checking passwords with bcrypt, answered by an inline:
 
 ```pawn
-#include <SSI_Extra\inline-bcrypt>
+#include <SSI_Extra/inline-bcrypt>
 
 Register(playerid, const password[]) {
     inline OnHashed(hash[BCRYPT_HASH_LENGTH]) {

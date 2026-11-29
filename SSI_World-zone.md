@@ -1,7 +1,7 @@
 # SSI_World\zone
 
 ```pawn
-#include <SSI_World\zone>
+#include <SSI_World/zone>
 ```
 
 ## Requirements

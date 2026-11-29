@@ -1,7 +1,7 @@
 # SSI\group
 
 ```pawn
-#include <SSI\group>
+#include <SSI/group>
 ```
 
 ## Requirements
@@ -17,8 +17,8 @@ Groups of players, as y_groups keeps them: a name, its members and what they
 may do.
 
 ```pawn
-#include <SSI\command>
-#include <SSI\group>
+#include <SSI/command>
+#include <SSI/group>
 
 new
     Group:ModeratorGroup,

@@ -1,7 +1,7 @@
 # SSI_Vehicle\parts
 
 ```pawn
-#include <SSI_Vehicle\parts>
+#include <SSI_Vehicle/parts>
 ```
 
 ## Quick Start

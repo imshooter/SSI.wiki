@@ -1,7 +1,7 @@
 # SSI_Extra\inline-dialog
 
 ```pawn
-#include <SSI_Extra\inline-dialog>
+#include <SSI_Extra/inline-dialog>
 ```
 
 ## Requirements
@@ -15,7 +15,7 @@
 Dialogs answered by an inline:
 
 ```pawn
-#include <SSI_Extra\inline-dialog>
+#include <SSI_Extra/inline-dialog>
 
 AskName(playerid) {
     inline OnAnswer(response, listitem, inputtext[MAX_PLAYER_NAME + 1]) {

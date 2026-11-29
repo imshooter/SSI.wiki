@@ -37,7 +37,7 @@ Captured inlines come from a pool of `SSI_INLINE_CLOSURES` slots, 256 by default
 
 ```pawn
 #define SSI_INLINE_CLOSURES (InlineClosure:1024)
-#include <SSI\inline>
+#include <SSI/inline>
 ```
 
 ## A test check with a string does not compile
