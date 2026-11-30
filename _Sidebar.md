@@ -56,6 +56,11 @@
 * [parts](SSI_Vehicle-parts)
 * [speed-camera](SSI_Vehicle-speed-camera)
 
+**SSI_Visual**
+
+* [bar](SSI_Visual-bar)
+* [screen-aspect](SSI_Visual-screen-aspect)
+
 **SSI_World**
 
 * [map-file](SSI_World-map-file)

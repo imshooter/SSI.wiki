@@ -3,7 +3,7 @@
 > [!NOTE]
 > Experimental version, already running in production. Made with Claude Opus 5.5.
 
-SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries live in the `SSI` folder, the inline versions of plugin functions in `SSI_Extra`, the player libraries in `SSI_Player`, the vehicle libraries in `SSI_Vehicle`, and the libraries of the map in `SSI_World`. Each one is included by its folder and name:
+SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries live in the `SSI` folder, the inline versions of plugin functions in `SSI_Extra`, the player libraries in `SSI_Player`, the vehicle libraries in `SSI_Vehicle`, the textdraw libraries in `SSI_Visual`, and the libraries of the map in `SSI_World`. Each one is included by its folder and name:
 
 ```pawn
 #include <SSI\collection>
@@ -76,6 +76,13 @@ SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries 
 | [objective](SSI_Vehicle-objective) | Marks the vehicle a player was sent to with the yellow arrow and a radar blip. |
 | [parts](SSI_Vehicle-parts) | The parts of a vehicle one at a time: some parameters, a door, window, tyre, lamp or panel is set while the others keep what the game has. |
 | [speed-camera](SSI_Vehicle-speed-camera) | Speed cameras: a pole by the road and a sphere of streamer area around it. |
+
+### SSI_Visual
+
+| Library | Description |
+| --- | --- |
+| [bar](SSI_Visual-bar) | Bars of a player that fill from one side as a value goes from its minimum to its maximum, as the health and armour of the game do. |
+| [screen-aspect](SSI_Visual-screen-aspect) | The shape of the screen of a player, for textdraws that keep their own shape on any screen. |
 
 ### SSI_World
 

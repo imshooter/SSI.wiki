@@ -13,7 +13,7 @@ With sampctl:
 sampctl package install imshooter/SSI
 ```
 
-By hand, copy the `SSI`, `SSI_Extra`, `SSI_Player`, `SSI_Vehicle` and `SSI_World` folders into the include folder of the compiler, such as `qawno/include`. The tree then looks like this:
+By hand, copy the `SSI`, `SSI_Extra`, `SSI_Player`, `SSI_Vehicle`, `SSI_Visual` and `SSI_World` folders into the include folder of the compiler, such as `qawno/include`. The tree then looks like this:
 
 ```
 qawno/include/
@@ -21,6 +21,7 @@ qawno/include/
     SSI_Extra/
     SSI_Player/
     SSI_Vehicle/
+    SSI_Visual/
     SSI_World/
 ```
 
@@ -45,7 +46,7 @@ Most libraries need nothing beyond open.mp. These need a plugin or component:
 | Library | Needs |
 | --- | --- |
 | `SSI_Extra\inline-object` | [streamer](https://github.com/samp-incognito/samp-streamer-plugin) |
-| `SSI_Extra\inline-mysql` | [MySQL](https://github.com/imshooter/MySQL) |
+| `SSI_Extra\inline-mysql` | [omp-mysql](https://github.com/imshooter/omp-mysql) 0.5.0 or later |
 | `SSI_Extra\inline-bcrypt` | [samp-bcrypt](https://github.com/Sreyas-Sreelal/samp-bcrypt) |
 | `SSI_Extra\inline-argon2` | [async-crypto](https://github.com/roseeast/async-crypto) |
 | `SSI_Extra\inline-pg` | [omp-postgresql](https://github.com/itskoleban/omp-postgresql) |
