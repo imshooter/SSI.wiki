@@ -27,10 +27,11 @@ new const
 - The official client is asked for its resolution when it connects, through
   client checks, which give back four bits of each byte read. Its width and
   height are read as integers, its width as a float and its height over 448,
-  and the sizes those bits allow are narrowed by the aspect with the
-  Widescreen Fix, or else by the usual resolutions. A size found that way, or
-  given with `SetPlayerScreenSize`, makes the aspect exact and lets a script
-  lay textdraws out in whole pixels.
+  which the Widescreen Fix multiplies by its HudHeightScale. The sizes those
+  bits allow are narrowed by the aspect with the fix, or else by the usual
+  resolutions, and a width tied with the next goes to the even one. A size
+  found that way, or given with `SetPlayerScreenSize`, makes the aspect exact
+  and lets a script lay textdraws out in whole pixels.
 - Without a size, the aspect comes from `GetPlayerCameraAspectRatio`, which is
   the real screen only with the Widescreen Fix. Without it the game reports
   1.3333 or 1.7764, its own widescreen option, whatever the screen is. The
