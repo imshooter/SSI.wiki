@@ -42,7 +42,7 @@ AddVehicleFreight(vehicleid, 1558);
   when no row has two. `OnCrateLoad` can refuse a crate, once each time it
   is lowered, and the crate or the stack is then put down as usual.
 
-![Crates on the bed of a flatbed, two side by side in each row](images/freight-bed.png) ![Crates in the back of a box van, seen from the forks](images/freight-box-van.png)
+![Crates on the bed of a flatbed, two side by side in each row](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Vehicle-freight-bed.png) ![Crates in the back of a box van, seen from the forks](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Vehicle-freight-box-van.png)
 
 ## API
 

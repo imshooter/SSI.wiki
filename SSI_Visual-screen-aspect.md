@@ -10,8 +10,8 @@
 
 ## Quick Start
 
-The shape of the screen of a player, for textdraws that keep their own shape
-on any screen.
+The shape and size of the screen of a player, for textdraws that keep their
+own shape on any screen.
 
 The game stretches the 640x448 canvas of textdraws over the whole screen, so
 one canvas unit is taller than it is wide by a different amount on 4:3, 16:10
@@ -24,15 +24,19 @@ new const
 ;
 ```
 
-The resolution changes nothing: the canvas grows with the screen, so every
-shape keeps its proportions in pixels at any size.
-
-- The aspect comes from `GetPlayerCameraAspectRatio`, which is the real
-  screen only with the Widescreen Fix. Without it the game reports 1.3333 or
-  1.7764, its own widescreen option, whatever the screen is. The official
-  client is asked whether it runs the fix when it connects. Until it answers,
-  and for other clients, those two values are taken as the option. A screen
-  that is not known gives `SCREEN_ASPECT_DEFAULT`.
+- The official client is asked for its resolution when it connects, through
+  client checks, which give back four bits of each byte read. Its width and
+  height are read as integers, its width as a float and its height over 448,
+  and the sizes those bits allow are narrowed by the aspect with the
+  Widescreen Fix, or else by the usual resolutions. A size found that way, or
+  given with `SetPlayerScreenSize`, makes the aspect exact and lets a script
+  lay textdraws out in whole pixels.
+- Without a size, the aspect comes from `GetPlayerCameraAspectRatio`, which is
+  the real screen only with the Widescreen Fix. Without it the game reports
+  1.3333 or 1.7764, its own widescreen option, whatever the screen is. The
+  client is asked whether it runs the fix. Until it answers, and for other
+  clients, those two values are taken as the option. A screen that is not
+  known gives `SCREEN_ASPECT_DEFAULT`.
 - The client sends `(aspect - 1) * 255` in one byte, so a screen wider than
   2:1 comes back less 256/255. A value between 1.30 and 1.40 other than 4:3
   is taken as such a screen.
@@ -53,7 +57,7 @@ The aspect of the screen of a player, as width over height.
 
 **Returns**
 
-- the aspect
+- the aspect, exact when the size is known
 - `SCREEN_ASPECT_DEFAULT` when it is not known
 
 ### `IsPlayerScreenAspectKnown`
@@ -62,7 +66,7 @@ The aspect of the screen of a player, as width over height.
 forward bool:IsPlayerScreenAspectKnown(playerid);
 ```
 
-Whether the game of a player reports the real shape of its screen, which it does with the Widescreen Fix.
+Whether the shape of the screen of a player is known, from its size or from the Widescreen Fix.
 
 | Parameter | Description |
 | --- | --- |
@@ -125,6 +129,50 @@ Whether the game of a player runs the Widescreen Fix.
 - `SCREEN_FIX_UNKNOWN` until it answers, and for clients that
   are not the official one
 
+### `GetPlayerScreenSize`
+
+```pawn
+forward bool:GetPlayerScreenSize(playerid, &width = 0, &height = 0);
+```
+
+The resolution of the game of a player, in pixels.
+
+| Parameter | Description |
+| --- | --- |
+| `playerid` | The player. |
+| `width` | The width. |
+| `height` | The height. |
+
+**Returns**
+
+- `true` it is known
+- `false` when:
+    + the player is not connected
+    + the client did not answer, or is not the official one
+    + more than one size fits its answers
+
+### `SetPlayerScreenSize`
+
+```pawn
+forward bool:SetPlayerScreenSize(playerid, width, height);
+```
+
+Tell the resolution of the game of a player, as a script asks them when `GetPlayerScreenSize` does not know it.
+
+| Parameter | Description |
+| --- | --- |
+| `playerid` | The player. |
+| `width` | The width, in pixels. |
+| `height` | The height, in pixels. |
+
+**Returns**
+
+- `true` it was set
+- `false` when:
+    + the player is not connected
+    + the size is out of range
+    + the client answered, and its answers rule the size out
+
 ## Events
 
 ### `OnPlayerWidescreenFixChecked`
@@ -141,3 +189,19 @@ The return value is not used.
 | --- | --- |
 | `playerid` | The player. |
 | `fix` | `SCREEN_FIX_PRESENT` or `SCREEN_FIX_ABSENT`. |
+
+### `OnPlayerScreenSizeFound`
+
+```pawn
+event OnPlayerScreenSizeFound(playerid, width, height);
+```
+
+The resolution of the game of a player became known, found from its answers or set.
+
+The return value is not used.
+
+| Parameter | Description |
+| --- | --- |
+| `playerid` | The player. |
+| `width` | The width, in pixels. |
+| `height` | The height, in pixels. |

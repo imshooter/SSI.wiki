@@ -27,7 +27,9 @@ ShowPlayerBar(playerid, barid);
 - A bar is a border, a background inside it and a fill over the background,
   three sprites, or two for a border of `0.0`. The border and the padding
   between the background and the fill are given in canvas rows and drawn as
-  long across, so they look the same on every side on any screen.
+  long across, so they look the same on every side on any screen. Once the
+  resolution of the player is known, the bar is laid out in whole pixels and
+  the border and the padding take the same number of pixels on every side.
 - `BAR_ANCHOR_NONE` stretches with the canvas, as any textdraw. The other
   anchors keep the shape the bar has on a 16:9 screen and its distance to
   the left edge, the centre or the right edge in the same proportion, as the
@@ -37,6 +39,8 @@ ShowPlayerBar(playerid, barid);
   Widescreen Fix. A new value sends only the fill, nothing when it fills the
   same, and draws the whole bar again first when the screen of the player
   changed shape.
+
+![Horizontal bars filling to the right and to the left](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Visual-bar-1-horizontal.gif) ![Vertical bars filling up and down](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Visual-bar-2-vertical.gif) ![Four bars growing out from the centre, one in each direction](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Visual-bar-3-cross.gif)
 
 ## API
 

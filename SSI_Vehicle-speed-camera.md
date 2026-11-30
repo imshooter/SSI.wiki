@@ -39,7 +39,7 @@ hook OnPlayerTriggeredSpeedCamera(playerid, SpeedCamera:cameraid, Float:speed, F
 - With `SPEED_CAMERA_FLASH` defined before the include, the screen of a
   driver caught flashes white for `SPEED_CAMERA_FLASH_TIME` milliseconds.
 
-![The flash of a speed camera on a speeding bike](images/speed-camera-flash.png) ![The fine shown after the flash, with the camera overhead](images/speed-camera-fine.png)
+![The flash of a speed camera on a speeding bike](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Vehicle-speed-camera-1-flash.png) ![The fine shown after the flash, with the camera overhead](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Vehicle-speed-camera-2-fine.png)
 
 ## API
 

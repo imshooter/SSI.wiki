@@ -82,7 +82,7 @@ SSI is a set of Pawn libraries for open.mp, built the way YSI is. The libraries 
 | Library | Description |
 | --- | --- |
 | [bar](SSI_Visual-bar) | Bars of a player that fill from one side as a value goes from its minimum to its maximum, as the health and armour of the game do. |
-| [screen-aspect](SSI_Visual-screen-aspect) | The shape of the screen of a player, for textdraws that keep their own shape on any screen. |
+| [screen-aspect](SSI_Visual-screen-aspect) | The shape and size of the screen of a player, for textdraws that keep their own shape on any screen. |
 
 ### SSI_World
 

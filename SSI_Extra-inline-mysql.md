@@ -8,7 +8,7 @@
 
 - `SSI\inline`
 - `SSI\va`
-- [MySQL](https://github.com/imshooter/MySQL)
+- [omp-mysql](https://github.com/imshooter/omp-mysql)
 
 ## Quick Start
 

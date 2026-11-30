@@ -16,7 +16,7 @@ blip. The marks are hidden while the player is in it, as driver or
 passenger, and come back when they get out. A player is sent to one vehicle
 at a time.
 
-![The yellow arrow over a trailer the player was sent to](images/vehicle-objective.png)
+![The yellow arrow over a trailer the player was sent to](https://raw.githubusercontent.com/imshooter/SSI/main/demo/SSI_Vehicle-objective.png)
 
 ## API
 
