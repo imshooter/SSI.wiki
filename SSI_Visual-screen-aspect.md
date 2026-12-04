@@ -26,21 +26,31 @@ new const
 
 - The official client is asked for its resolution when it connects, through
   client checks, which give back four bits of each byte read. Its width and
-  height are read as integers, its width as a float and its height over 448,
-  which the Widescreen Fix multiplies by its HudHeightScale. The sizes those
-  bits allow are narrowed by the aspect with the fix, or else by the usual
-  resolutions, and a width tied with the next goes to the even one. A size
-  found that way, or given with `SetPlayerScreenSize`, makes the aspect exact
-  and lets a script lay textdraws out in whole pixels.
+  height are read as integers and its width as a float, and so are the scale
+  of the game's font and the scale of the last text it printed. At
+  connection the font's follows the width over 640 and the height over 448,
+  which the Widescreen Fix multiplies by its HudHeightScale, so with the fix
+  it follows the height alone. The last print's adds more bits while it is
+  the HUD's, which a reconnection may not keep, so it is tried first and
+  dropped when nothing fits it. The bits leave each size a set of numbers
+  that share some bits, walked member by member. With the fix, each width is
+  paired with the heights its aspect allows, and the pair with the most for
+  it wins: heights that fit the scale 0.8 or 1.0, or else another the fix may
+  be set to, a usual resolution, an aspect near 16:9 and an even width.
+  Without the fix, the widths and heights that fit the scales win, or else
+  the one usual resolution that fits. A size whose rivals all lie within
+  three pixels is read, any other is guessed, as `GetPlayerScreenSizeSource`
+  tells. A size, or one given with `SetPlayerScreenSize`, makes the aspect
+  exact and lets a script lay textdraws out in whole pixels.
 - Without a size, the aspect comes from `GetPlayerCameraAspectRatio`, which is
   the real screen only with the Widescreen Fix. Without it the game reports
   1.3333 or 1.7764, its own widescreen option, whatever the screen is. The
   client is asked whether it runs the fix. Until it answers, and for other
   clients, those two values are taken as the option. A screen that is not
   known gives `SCREEN_ASPECT_DEFAULT`.
-- The client sends `(aspect - 1) * 255` in one byte, so a screen wider than
-  2:1 comes back less 256/255. A value between 1.30 and 1.40 other than 4:3
-  is taken as such a screen.
+- The client sends `(aspect - 1) * 255` truncated in one byte, so a screen
+  wider than 2:1 comes back less 256/255. A value between 1.30 and 1.40
+  other than 4:3 is taken as such a screen.
 
 ## API
 
@@ -146,11 +156,52 @@ The resolution of the game of a player, in pixels.
 
 **Returns**
 
-- `true` it is known
+- `true` it is known, or guessed as `GetPlayerScreenSizeSource`
+  tells
 - `false` when:
     + the player is not connected
     + the client did not answer, or is not the official one
-    + more than one size fits its answers
+    + its answers fit no size, or too many to guess one
+
+### `GetPlayerScreenSizeSource`
+
+```pawn
+forward SCREEN_SIZE:GetPlayerScreenSizeSource(playerid);
+```
+
+Where the resolution of the game of a player came from.
+
+| Parameter | Description |
+| --- | --- |
+| `playerid` | The player. |
+
+**Returns**
+
+- `SCREEN_SIZE_READ` from the answers of its client, within three
+  pixels
+- `SCREEN_SIZE_GUESSED` the likeliest of sizes far apart that
+  fit its answers, so a script may ask the player
+- `SCREEN_SIZE_SET` with `SetPlayerScreenSize`
+- `SCREEN_SIZE_UNKNOWN` when it is not known
+
+### `GetPlayerUsualScreenSizes`
+
+```pawn
+forward GetPlayerUsualScreenSizes(playerid, widths[], heights[], size = sizeof (widths));
+```
+
+The usual resolutions that fit the answers of the client of a player, for a script to offer the player when the size is not known or guessed.
+
+| Parameter | Description |
+| --- | --- |
+| `playerid` | The player. |
+| `widths` | The widths, in pixels. |
+| `heights` | The heights, in pixels. |
+| `size` | The most to give. |
+
+**Returns**
+
+How many were given, none until the client answered.
 
 ### `SetPlayerScreenSize`
 
@@ -197,7 +248,7 @@ The return value is not used.
 event OnPlayerScreenSizeFound(playerid, width, height);
 ```
 
-The resolution of the game of a player became known, found from its answers or set.
+The resolution of the game of a player became known, read from its answers, guessed or set, as `GetPlayerScreenSizeSource` tells.
 
 The return value is not used.
 
