@@ -28,8 +28,21 @@ hook OnPlayerConnect(playerid) {
 ```
 
 The hooks of a callback run in the order they were declared, from the first
-include to the last, and the public of the callback, if the script has one,
-runs last. The callback returns what they all returned, joined with `&` when
+include to the last, and then the public of the callback, if the script has
+one. `hook early` runs before the other hooks and `hook late` after the
+public, each kind in the order it was declared, so a late hook also comes
+after a library that hooks the callback with a public of its own, as ALS
+does:
+
+```pawn
+hook late OnPlayerConnect(playerid) {
+    TogglePlayerSpectating(playerid, true);
+
+    return 1;
+}
+```
+
+The callback returns what they all returned, joined with `&` when
 its default return is `1` and with `|` when it is `0`. A hook that returns
 `~0` or `~1` ends the chain there: the callback returns `0` or `1` and nothing
 after that hook runs. A hook can be written for a state, as a public can:
@@ -79,7 +92,7 @@ index out of bounds error.
 
 ### `hook`
 
-Declare a hook of a callback, with `native` a hook of a native, or with `function` or `stock` a hook of a function of the script.
+Declare a hook of a callback, with `early` or `late` one that runs before its other hooks or after its public, with `native` a hook of a native, or with `function` or `stock` a hook of a function of the script.
 
 ```pawn
 hook OnPlayerDisconnect(playerid, reason) {
